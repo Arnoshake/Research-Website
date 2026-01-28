@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Research homepage for projects under Dr. Zhengnan Li at The University of Alabama." />
+  <title>Research | Dr. Zhengnan Li Group</title>
+
+  <style>
+    :root{
+      --bg: #0b1020;
+      --card: rgba(255,255,255,0.06);
+      --text: rgba(255,255,255,0.92);
+      --muted: rgba(255,255,255,0.72);
+      --border: rgba(255,255,255,0.14);
+      --accent: #7dd3fc;
+      --accent2:#a78bfa;
+      --shadow: 0 10px 30px rgba(0,0,0,0.35);
+      --radius: 16px;
+      --max: 1100px;
+    }
+
+    *{ box-sizing: border-box; }
+    body{
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: radial-gradient(900px 600px at 20% 0%, rgba(125,211,252,0.18), transparent 60%),
+                  radial-gradient(900px 600px at 90% 10%, rgba(167,139,250,0.18), transparent 60%),
+                  var(--bg);
+      line-height: 1.55;
+    }
+
+    a{ color: var(--accent); text-decoration: none; }
+    a:hover{ text-decoration: underline; }
+
+    .wrap{ max-width: var(--max); margin: 0 auto; padding: 24px; }
+
+    header{
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+      background: rgba(11,16,32,0.75);
+      border-bottom: 1px solid var(--border);
+      z-index: 10;
+    }
+
+    .nav{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand{
+      display: grid;
+      gap: 2px;
+    }
+    .brand .top{
+      font-weight: 800;
+      letter-spacing: -0.2px;
+    }
+    .brand .sub{
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    nav ul{
+      list-style: none;
+      display: flex;
+      gap: 10px;
+      padding: 0;
+      margin: 0;
+      flex-wrap: wrap;
+    }
+
+    nav a{
+      padding: 8px 12px;
+      border-radius: 10px;
+      color: var(--muted);
+    }
+
+    nav a:hover{
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .card{
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    h1{
+      font-size: clamp(28px, 4vw, 44px);
+      margin: 0 0 10px;
+      letter-spacing: -0.6px;
+      line-height: 1.05;
+    }
+
+    section{ padding: 20px 0; }
+
+    .grid-2{
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .grid-3{
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .tile{ padding: 20px; }
+
+    .pill{
+      display: inline-block;
+      margin: 6px 6px 0 0;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.04);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .section-head{
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin: 6px 0 12px;
+    }
+
+    h2{
+      margin: 0;
+      font-size: 1.25rem;
+      letter-spacing: -0.2px;
+    }
+
+    .hint{
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Topic / Project cards */
+    .topic{
+      padding: 18px;
+      display: grid;
+      gap: 10px;
+    }
+    .topic h3{
+      margin: 0;
+      font-size: 1.05rem;
+      letter-spacing: -0.2px;
+    }
+    .meta{
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .kvs{
+      display: grid;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .kv{
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 10px;
+      align-items: start;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255,255,255,0.10);
+    }
+    .kv:first-child{ border-top: none; padding-top: 0; }
+    .kv b{ color: var(--text); }
+
+    footer{
+      border-top: 1px solid var(--border);
+      margin-top: 28px;
+      padding: 24px 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 900px){
+      .grid-2, .grid-3{ grid-template-columns: 1fr; }
+      .kv{ grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <div class="top">Research Projects — Dr. Zhengnan Li Group</div>
+      <div class="sub">
+        The University of Alabama ·
+        <a href="https://eng.ua.edu/eng-directory/dr-zhengnan-li/" target="_blank" rel="noopener">Advisor profile</a>
+      </div>
+    </div>
+
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#topics">Current Topics</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#people">People</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO / OVERVIEW -->
+  <section id="overview">
+    <div class="grid-2">
+      <div class="card tile">
+        <h1>Applied Acoustics · Signal Processing · Embedded Systems</h1>
+        <p>
+          This site summarizes ongoing research activities under
+          <a href="https://eng.ua.edu/eng-directory/dr-zhengnan-li/" target="_blank" rel="noopener">Dr. Zhengnan Li</a>
+          at The University of Alabama. The group focuses on practical, hardware-aware methods for sensing, communication,
+          and real-time signal processing—bridging theory, measurement, and deployment.
+        </p>
+
+        <div>
+          <span class="pill">Acoustics & Audio</span>
+          <span class="pill">DSP</span>
+          <span class="pill">Embedded/Realtime</span>
+          <span class="pill">Measurement & Testbeds</span>
+          <span class="pill">Communications</span>
+        </div>
+      </div>
+
+      <aside class="card tile">
+        <h2>Quick Links</h2>
+        <p class="meta" style="margin-top:8px;">
+          <b>Advisor:</b> Dr. Zhengnan Li<br>
+          <a href="mailto:zhengnan.li@ua.edu">zhengnan.li@ua.edu</a>
+        </p>
+        <p class="meta">
+          <b>Student/Engineer Contact:</b> Zachary West<br>
+          <a href="mailto:zjwest1@crimson.ua.edu">zjwest1@crimson.ua.edu</a><br>
+          <a href="https://zacharyjwest.com" target="_blank" rel="noopener">zacharyjwest.com</a>
+        </p>
+        <p class="meta" style="margin-bottom:0;">
+          <b>Note:</b> Replace or remove student contact if you want a lab-only public page.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- CURRENT TOPICS -->
+  <section id="topics">
+    <div class="section-head">
+      <h2>Current Research Topics</h2>
+      <p class="hint">Each topic card is a template you can duplicate.</p>
+    </div>
+
+    <div class="grid-3">
+
+      <!-- TOPIC TEMPLATE (blank) -->
+      <article class="card topic">
+        <h3>[Template] Topic Title</h3>
+        <div class="meta">Status: [Active / Planning / Completed] · Last updated: <span class="js-today"></span></div>
+
+        <div class="kvs">
+          <div class="kv">
+            <b>Goal</b>
+            <div>[One sentence: what are we trying to prove/build/measure?]</div>
+          </div>
+          <div class="kv">
+            <b>Why it matters</b>
+            <div>[1–2 sentences: impact, users, or research gap.]</div>
+          </div>
+          <div class="kv">
+            <b>Approach</b>
+            <div>[Methods + key constraints (latency, bandwidth, accuracy, hardware limits).]</div>
+          </div>
+          <div class="kv">
+            <b>Artifacts</b>
+            <div>[Datasets, schematics, code repo, paper draft, poster, etc.]</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- TOPIC TEMPLATE (blank) -->
+      <article class="card topic">
+        <h3>[Template] Topic Title</h3>
+        <div class="meta">Status: [Active / Planning / Completed] · Last updated: <span class="js-today"></span></div>
+
+        <div class="kvs">
+          <div class="kv"><b>Goal</b><div>[...]</div></div>
+          <div class="kv"><b>Why it matters</b><div>[...]</div></div>
+          <div class="kv"><b>Approach</b><div>[...]</div></div>
+          <div class="kv"><b>Artifacts</b><div>[...]</div></div>
+        </div>
+      </article>
+
+      <!-- FILLED TEMPLATE: COMMUNICATIONS TESTBED -->
+      <article class="card topic">
+        <h3>Over-the-Air Communications Testbed (32-channel upgrade)</h3>
+        <div class="meta">Status: Active · Last updated: <span class="js-today"></span></div>
+
+        <div class="kvs">
+          <div class="kv">
+            <b>Goal</b>
+            <div>
+              Expand an existing over-the-air (OTA) communications testbed to support
+              <b>32 simultaneous channels</b> while maintaining performance targets (sample rate, latency, and synchronization)
+              and keeping cost increases minimal.
+            </div>
+          </div>
+
+          <div class="kv">
+            <b>Why it matters</b>
+            <div>
+              A higher channel-count testbed enables controlled, repeatable experiments for multi-signal scenarios
+              (e.g., interference studies, MIMO-like measurement setups, array processing, and algorithm validation)
+              without needing an external facility.
+            </div>
+          </div>
+
+          <div class="kv">
+            <b>Approach</b>
+            <div>
+              Use a networked-audio style architecture to scale I/O through synchronized multi-channel interfaces.
+              The current system uses AVB networking with a USB/AVB bridge and multi-channel audio interfaces; the upgrade work focuses on:
+              (1) scaling interface count to reach 32 channels, (2) verifying end-to-end timing/sync behavior,
+              (3) confirming switch/network requirements (Layer-2 AVB support), and (4) validating that the data path supports
+              simultaneous capture/playback under realistic load.
+            </div>
+          </div>
+
+          <div class="kv">
+            <b>Artifacts</b>
+            <div>
+              • System block diagram & wiring plan (AVB network + converters + host)<br>
+              • Channel map + test procedure (tone inject, loopback, latency checks, sync verification)<br>
+              • Bill of Materials (BOM) with upgrade options and price/performance trade study<br>
+              • Notes on AVB switch compatibility and configuration checklist
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- FACILITIES -->
+  <section id="facilities">
+    <div class="section-head">
+      <h2>Facilities & Tooling</h2>
+      <p class="hint">Template list for lab infrastructure and test equipment.</p>
+    </div>
+
+    <div class="card tile">
+      <ul style="margin:0; padding-left: 18px; color: var(--muted);">
+        <li><b style="color:var(--text);">Testbeds:</b> [OTA comms testbed, acoustic measurement rigs, etc.]</li>
+        <li><b style="color:var(--text);">Hardware:</b> [interfaces, microcontrollers, amplifiers, sensors]</li>
+        <li><b style="color:var(--text);">Software:</b> [Python/MATLAB tooling, DSP pipelines, firmware]</li>
+        <li><b style="color:var(--text);">Measurement:</b> [oscilloscopes, analyzers, calibration procedures]</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PEOPLE -->
+  <section id="people">
+    <div class="section-head">
+      <h2>People</h2>
+      <p class="hint">Keep this minimal for a public page.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card tile">
+        <h3 style="margin-top:0;">Dr. Zhengnan Li</h3>
+        <p class="meta" style="margin:0;">
+          Principal Investigator<br>
+          <a href="mailto:zhengnan.li@ua.edu">zhengnan.li@ua.edu</a><br>
+          <a href="https://eng.ua.edu/eng-directory/dr-zhengnan-li/" target="_blank" rel="noopener">UA profile</a>
+        </p>
+      </div>
+
+      <div class="card tile">
+        <h3 style="margin-top:0;">[Name]</h3>
+        <p class="meta" style="margin:0;">
+          [Role]<br>
+          <a href="mailto:someone@ua.edu">someone@ua.edu</a><br>
+          <a href="#">Website</a>
+        </p>
+      </div>
+
+      <div class="card tile">
+        <h3 style="margin-top:0;">[Name]</h3>
+        <p class="meta" style="margin:0;">
+          [Role]<br>
+          <a href="mailto:someone@ua.edu">someone@ua.edu</a><br>
+          <a href="#">Website</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="card tile">
+      <h2 style="margin-top:0;">Contact</h2>
+      <p class="meta" style="margin:0;">
+        For research inquiries, contact Dr. Zhengnan Li:
+        <a href="mailto:zhengnan.li@ua.edu">zhengnan.li@ua.edu</a>.
+        <br>
+        For testbed / implementation questions (optional), contact:
+        <a href="mailto:zjwest1@crimson.ua.edu">zjwest1@crimson.ua.edu</a>.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Dr. Zhengnan Li Group · The University of Alabama
+  </footer>
+</main>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  for (const el of document.querySelectorAll(".js-today")) {
+    el.textContent = new Date().toLocaleDateString(undefined, { year: "numeric", month: "short", day: "2-digit" });
+  }
+</script>
+</body>
+</html>
